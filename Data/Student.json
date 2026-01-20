@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "age": 20,
+    "major": "Computer Science",
+    "grade": "A",
+    "createdAt": "2023-10-01T10:00:00Z",
+    "updatedAt": "2023-10-01T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "age": 21,
+    "major": "Mathematics",
+    "grade": "B+",
+    "createdAt": "2023-10-02T11:00:00Z",
+    "updatedAt": "2023-10-02T11:00:00Z"
+  },
+  {
+    "id": 3,
+    "name": "Michael Brown",
+    "age": 22,
+    "major": "Physics",
+    "grade": "A-",
+    "createdAt": "2023-10-03T12:00:00Z",
+    "updatedAt": "2023-10-03T12:00:00Z"
+  },
+  {
+    "id": 4,
+    "name": "Emily Johnson",
+    "age": 19,
+    "major": "Biology",
+    "grade": "B",
+    "createdAt": "2023-10-04T13:00:00Z",
+    "updatedAt": "2023-10-04T13:00:00Z"
+  },
+  {
+    "id": 5,
+    "name": "David Lee",
+    "age": 23,
+    "major": "Chemistry",
+    "grade": "A",
+    "createdAt": "2023-10-05T14:00:00Z",
+    "updatedAt": "2023-10-05T14:00:00Z"
+  },
+  {
+    "id": 6,
+    "name": "Sarah Wilson",
+    "age": 20,
+    "major": "English Literature",
+    "grade": "B+",
+    "createdAt": "2023-10-06T15:00:00Z",
+    "updatedAt": "2023-10-06T15:00:00Z"
+  },
+  {
+    "id": 7,
+    "name": "Chris Martinez",
+    "age": 22,
+    "major": "History",
+    "grade": "A-",
+    "createdAt": "2023-10-07T16:00:00Z",
+    "updatedAt": "2023-10-07T16:00:00Z"
+  },
+  {
+    "id": 8,
+    "name": "Amanda Clark",
+    "age": 21,
+    "major": "Philosophy",
+    "grade": "B",
+    "createdAt": "2023-10-08T17:00:00Z",
+    "updatedAt": "2023-10-08T17:00:00Z"
+  },
+  {
+    "id": 9,
+    "name": "James Lewis",
+    "age": 19,
+    "major": "Psychology",
+    "grade": "A",
+    "createdAt": "2023-10-09T18:00:00Z",
+    "updatedAt": "2023-10-09T18:00:00Z"
+  },
+  {
+    "id": 10,
+    "name": "Patricia Walker",
+    "age": 23,
+    "major": "Sociology",
+    "grade": "B+",
+    "createdAt": "2023-10-10T19:00:00Z",
+    "updatedAt": "2023-10-10T19:00:00Z"
+  },
+  {
+    "id": 11,
+    "name": "Brian Hall",
+    "age": 20,
+    "major": "Political Science",
+    "grade": "A-",
+    "createdAt": "2023-10-11T20:00:00Z",
+    "updatedAt": "2023-10-11T20:00:00Z"
+  },
+  {
+    "id": 12,
+    "name": "Laura Young",
+    "age": 21,
+    "major": "Economics",
+    "grade": "B",
+    "createdAt": "2023-10-12T21:00:00Z",
+    "updatedAt": "2023-10-12T21:00:00Z"
+  }
+]
